@@ -1,0 +1,8 @@
+numpy
+torch
+torchaudio
+faster-whisper
+pyannote.audio
+huggingface_hub<1.0
+soundfile
+opencv-python
